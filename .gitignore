@@ -1,0 +1,37 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+
+# Private student data
+database/
+dataset/
+embeddings/
+
+# Generated files
+attendance/
+outputs/
+*.db
+*.sqlite
+*.sqlite3
+*.pkl
+*.log
+*.tmp
+
+# Temporary development files
+src/tempCodeRunnerFile.py
+src/detector_01.py
+
+# Manual testing scripts
+test_attendance.py
+test_database.py
+test_recognizer.py
+test_register.py
