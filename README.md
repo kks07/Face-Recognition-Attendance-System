@@ -18,7 +18,7 @@ Student details and attendance records are maintained using an SQLite database.
 - Automatic attendance marking.
 - Prevention of duplicate attendance for the same date.
 - Student removal and re-registration.
-- Temporary preservation of attendance history for seven days.
+- Temporary preservation of attendance history for 7 days.
 - Automatic deletion of expired student records.
 
 ## Technologies Used
@@ -32,7 +32,7 @@ Student details and attendance records are maintained using an SQLite database.
 
 ## System Requirements
 
-- Windows 10 or Windows 11
+- Windows 10/11 (tested environment)
 - Python 3.11
 - A working webcam
 
@@ -75,7 +75,7 @@ During attendance, the application captures webcam frames and compares detected 
 
 Each student can have only one attendance record per day.
 
-When a student is removed, their account is deactivated and their face embedding is deleted. Their attendance and registration history are retained for seven days. After the retention period, the expired records are permanently deleted when the application starts.
+When a student is removed, their account is deactivated and their face embedding is deleted. Their attendance and registration history are retained for 7 days. After the retention period, the expired records are permanently deleted when the application starts.
 
 ## Data Storage
 
